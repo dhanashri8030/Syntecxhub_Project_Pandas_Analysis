@@ -1,0 +1,41 @@
+Name,Age,Marks,City,Programming Skill,Communication Skill,Projects,Internship,Certification,Attendance
+Aayush,21,92,Pune,Python,Excellent,5,Yes,Data Science,95
+Sneha,22,96,Mumbai,Java,Excellent,6,Yes,Cloud Computing,97
+Arti,20,89,Pune,Web Development,Good,4,No,Frontend Development,91
+Mulji,25,98,Gandhi Nagar,Machine Learning,Excellent,8,Yes,AI & ML,99
+Jinisha,19,87,Surat,C++,Good,3,No,C Programming,88
+Rahul,23,94,Delhi,Data Analytics,Excellent,7,Yes,Power BI,96
+Priya,21,90,Nashik,Python,Good,5,Yes,SQL,93
+Karan,24,85,Ahmedabad,Cyber Security,Average,2,No,Ethical Hacking,84
+Megha,20,97,Jaipur,Artificial Intelligence,Excellent,9,Yes,Deep Learning,98
+Rohan,22,88,Indore,App Development,Good,4,Yes,Android Development,90
+Isha,19,91,Thane,UI/UX Design,Excellent,5,No,Figma Design,92
+Dev,26,99,Bangalore,Full Stack Development,Excellent,10,Yes,React & NodeJS,100
+Tanvi,21,86,Nagpur,Python,Good,3,No,Data Visualization,87
+Yash,23,45,Hyderabad,Cloud Computing,Excellent,6,Yes,AWS Certified,95
+Neha,20,89,Vadodara,Database Management,Good,4,No,MySQL,90
+Aman,22,84,Chennai,JavaScript,Good,3,Yes,Web Designing,86
+Ritika,21,75,Kolkata,Data Science,Excellent,7,Yes,Python Advanced,97
+Harsh,24,88,Lucknow,C++,Average,2,No,C++ Advanced,85
+Pooja,20,91,Bhopal,Machine Learning,Good,5,Yes,ML Basics,93
+Nikhil,23,90,Patna,Java,Excellent,6,Yes,Spring Boot,94
+Simran,22,87,Amritsar,UI/UX Design,Good,4,No,Adobe XD,89
+Aditya,25,96,Noida,Artificial Intelligence,Excellent,8,Yes,AI Expert,98
+Kajal,19,85,Rajkot,Python,Average,2,No,Python Basics,83
+Vivek,24,92,Kanpur,Cloud Computing,Excellent,7,Yes,Azure Fundamentals,95
+Anjali,21,93,Goa,Web Development,Excellent,6,Yes,ReactJS,96
+Soham,20,86,Thane,Data Analytics,Good,3,No,Excel Analytics,88
+Reema,23,97,Chandigarh,Full Stack Development,Excellent,9,Yes,MERN Stack,99
+Manav,22,89,Varanasi,Cyber Security,Good,4,Yes,Network Security,91
+Tina,21,90,Raipur,Database Management,Good,5,No,Oracle SQL,92
+Aryan,24,98,Bangalore,Machine Learning,Excellent,10,Yes,TensorFlow,100
+Mansi,20,88,Pune,Python,Good,4,No,Python for Data Science,90
+Deep,23,94,Mumbai,App Development,Excellent,7,Yes,Flutter Development,96
+Krisha,21,87,Ahmedabad,UI/UX Design,Good,3,No,Figma Advanced,89
+Parth,25,95,Delhi,Cloud Computing,Excellent,8,Yes,AWS Architect,98
+Riddhi,22,91,Surat,Web Development,Good,5,Yes,HTML CSS JS,93
+Jay,20,84,Nashik,C Programming,Average,2,No,C Basics,82
+Naina,23,96,Hyderabad,Artificial Intelligence,Excellent,9,Yes,Neural Networks,99
+Om,21,89,Jaipur,Java,Good,4,No,Core Java,90
+Khushi,22,58,Indore,Data Science,Excellent,6,Yes,Statistics for DS,95
+Yuvraj,24,85,Nagpur,Cyber Security,Average,3,No,Kali Linux,86
